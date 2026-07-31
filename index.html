@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Letter</title>
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#f7e9dc;
+  font-family:Georgia,serif;
+}
+
+.container{
+  text-align:center;
+}
+
+.envelope{
+  width:280px;
+  height:180px;
+  background:#d9a679;
+  border-radius:10px;
+  position:relative;
+  cursor:pointer;
+  box-shadow:0 10px 25px #999;
+}
+
+.envelope:before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  border-left:140px solid transparent;
+  border-right:140px solid transparent;
+  border-top:90px solid #c58b5c;
+}
+
+button{
+  margin-top:25px;
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:#8b4513;
+  color:white;
+  font-size:16px;
+}
+
+.letter{
+  display:none;
+  width:300px;
+  background:#fffdf5;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 5px 20px #aaa;
+  line-height:1.7;
+}
+
+.show{
+  display:block;
+}
+
+h2{
+ color:#8b4513;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="envelope" onclick="openLetter()"></div>
+
+<button onclick="openLetter()">Open Letter 💌</button>
+
+<div class="letter" id="letter">
+
+<h2>প্রিয় নোশিং,</h2>
+
+<p>
+এখানে তোমার নিজের লেখা চিঠি বসাবে।  
+এই জায়গায় তোমার মনের কথা, স্মৃতি আর অনুভূতিগুলো লিখে দিও।
+</p>
+
+<p>
+জীবনের সুন্দর মুহূর্তগুলোর মধ্যে কিছু মানুষ আলাদা হয়ে থাকে।
+তুমিও তেমন একজন।
+</p>
+
+<p>
+ভালো থেকো সবসময়। ❤️
+</p>
+
+</div>
+
+</div>
+
+
+<script>
+function openLetter(){
+ document.querySelector(".envelope").style.display="none";
+ document.querySelector("button").style.display="none";
+ document.getElementById("letter").classList.add("show");
+}
+</script>
+
+</body>
+</html>
